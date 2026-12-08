@@ -82,6 +82,7 @@ namespace PpsMenu
                 new MenuItem { Key = "DITCHEND", Label = "DITCHEND", Description = "- В сивилски файл поставяме блока за начало било и край на канавките, като взима километража и посоката от Алаймънта", AutoCADCommand = "DITCHEND" },
                 new MenuItem { Key = "tkmshaft", Label = "tkmshaft", Description = "- Поставя шахтите на ТКМ в ситуация, като ги завърта, ако се избере динамичния блок TKM-Shafts", AutoCADCommand = "tkmshaft" },
                 new MenuItem { Key = "PoleNum", Label = "PoleNum", Description = "- Взима номерата на стълбовете от блоковете от Контактна мрежа и ги записва до самите стълбове", AutoCADCommand = "PoleNum" },
+                new MenuItem { Key = "FENCEKM", Label = "FENCEKM", Description = "- Километрира начало и край на оградата (трябва ви алаймънт)", AutoCADCommand = "FENCEKM" },
              // ;;; END DCL SITUACIA ITEMS
             }},
 
@@ -491,6 +492,7 @@ namespace PpsMenu
             { "ogradidim", "ogradidim" },
             { "sounddim", "sounddim" },
             { "bounddim", "bounddim" },
+            { "FENCEKM", "FENCEKM" },
         // ;;; END COMMAND MAP
         };
     }
