@@ -306,6 +306,7 @@ namespace PpsMenu
                 new MenuItem { Key = "regVro", Label = "regVro", Description = "- Изкарва регистър в ПРОФИЛ на ПЪТ във файл в същата папка.", AutoCADCommand = "regVro" },
                 new MenuItem { Key = "regCro", Label = "regCro", Description = "- Изкарва КООРДИНАТЕН регистър на ПЪТ във файл в същата папка.", AutoCADCommand = "regCro" },
                 new MenuItem { Key = "cPExp", Label = "cPExp", Description = "- Изкарва регистър на реперите от сивилски точки. Маркира се алаймънт и всички сивилски точки", AutoCADCommand = "cPExp" },
+                new MenuItem { Key = "regattograda", Label = "regattograda", Description = "- Изкарва регистър на огратада (трябва ви алаймънт)", AutoCADCommand = "regattograda" },
             // ;;; END DCL REGISTRI ITEMS
             }}
 
@@ -493,6 +494,7 @@ namespace PpsMenu
             { "sounddim", "sounddim" },
             { "bounddim", "bounddim" },
             { "FENCEKM", "FENCEKM" },
+            { "regattograda", "regattograda" },
         // ;;; END COMMAND MAP
         };
     }
