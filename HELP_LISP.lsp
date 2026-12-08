@@ -165,6 +165,7 @@ namespace PpsMenu
                 new MenuItem { Key = "ogradidim", Label = "ogradidim", Description = "- Автоматично слага дименсиите на оградите до най-близката проекта ос", AutoCADCommand = "ogradidim" },
                 new MenuItem { Key = "sounddim", Label = "sounddim", Description = "- Автоматично слага дименсиите на шумозащитните екрани до най-близката проекта ос", AutoCADCommand = "sounddim" },
                 new MenuItem { Key = "bounddim", Label = "bounddim", Description = "- Автоматично слага дименсиите на границата на собственост до най-близката проекта ос", AutoCADCommand = "bounddim" },
+                new MenuItem { Key = "step", Label = "step", Description = "- Изчертава стъпала при насипи", AutoCADCommand = "step" },
             // ;;; END DCL NAPRECHNI ITEMS
             }},
 
@@ -495,6 +496,7 @@ namespace PpsMenu
             { "bounddim", "bounddim" },
             { "FENCEKM", "FENCEKM" },
             { "regattograda", "regattograda" },
+            { "step", "step" },
         // ;;; END COMMAND MAP
         };
     }
