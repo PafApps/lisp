@@ -83,6 +83,7 @@ namespace PpsMenu
                 new MenuItem { Key = "tkmshaft", Label = "tkmshaft", Description = "- Поставя шахтите на ТКМ в ситуация, като ги завърта, ако се избере динамичния блок TKM-Shafts", AutoCADCommand = "tkmshaft" },
                 new MenuItem { Key = "PoleNum", Label = "PoleNum", Description = "- Взима номерата на стълбовете от блоковете от Контактна мрежа и ги записва до самите стълбове", AutoCADCommand = "PoleNum" },
                 new MenuItem { Key = "FENCEKM", Label = "FENCEKM", Description = "- Километрира начало и край на оградата (трябва ви алаймънт)", AutoCADCommand = "FENCEKM" },
+                new MenuItem { Key = "DZ", Label = "DZ", Description = "- Поставя дистанционния знак в ситуация - ползва 4 случая", AutoCADCommand = "DZ" },
              // ;;; END DCL SITUACIA ITEMS
             }},
 
@@ -497,6 +498,7 @@ namespace PpsMenu
             { "FENCEKM", "FENCEKM" },
             { "regattograda", "regattograda" },
             { "step", "step" },
+            { "DZ", "DZ" },
         // ;;; END COMMAND MAP
         };
     }
