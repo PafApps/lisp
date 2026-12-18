@@ -85,6 +85,7 @@ namespace PpsMenu
                 new MenuItem { Key = "FENCEKM", Label = "FENCEKM", Description = "- Километрира начало и край на оградата (трябва ви алаймънт)", AutoCADCommand = "FENCEKM" },
                 new MenuItem { Key = "DZ", Label = "DZ", Description = "- Поставя дистанционния знак в ситуация - ползва 4 случая", AutoCADCommand = "DZ" },
                 new MenuItem { Key = "QJP", Label = "QJP", Description = "- Разделяне на железния път по слоеве спрямо категорията на линията и спрямо R на кривите, което да помогне за изкарване на количества за железен път.", AutoCADCommand = "QJP" },
+                new MenuItem { Key = "POL", Label = "POL", Description = "- Изкарва полезната дължина на избран коловоз, като избираме между 3 варианта", AutoCADCommand = "POL" },
              // ;;; END DCL SITUACIA ITEMS
             }},
 
@@ -501,6 +502,7 @@ namespace PpsMenu
             { "step", "step" },
             { "DZ", "DZ" },
             { "QJP", "QJP" },
+            { "POL", "POL" },
         // ;;; END COMMAND MAP
         };
     }
